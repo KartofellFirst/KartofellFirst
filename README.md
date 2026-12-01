@@ -1,11 +1,11 @@
 <kbd><i>&lt;sup :></i></kbd>
 
 <details><summary><b>click</b></summary>
-<kbd>&lt;experiencelist></kbd> <kbd><- ask whatever you want about listed below</kbd><br>
+<kbd>&lt;experiencelist></kbd> <br>
 <sup>
 &emsp;&emsp;<b>robotics</b> (anything from mini-computers to washing machines. ESP and Arduino) from 2016, <br> 
 &emsp;&emsp;<b>backend</b> (desktop applications, PWAs, web services, telegram bots, APIs) from 2022, <br>
-&emsp;&emsp;<b>frontend</b> (clean html, css, js. Know Node/TypeScript a little bit) from 2023, <br>
+&emsp;&emsp;<b>frontend</b> (clean html, css and js) from 2023, <br>
 &emsp;&emsp;<b>server setup</b> (deploy from linux servers) from 2022, <br>
 &emsp;&emsp;<b>linux</b> (had a few linux rises) from 2025, <br>
 &emsp;&emsp;<b>gamedev</b> (~20 Unity projects, 2 Godot projects) from 2021, <br>
